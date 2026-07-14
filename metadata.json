@@ -1,0 +1,6 @@
+{
+  "name": "SABSphere",
+  "description": "An AI-driven student automation and social platform for SABS University Jamshoro, facilitating portfolios, career discovery, AI-powered content automation, and community collaboration.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
